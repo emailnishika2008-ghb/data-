@@ -1,0 +1,375 @@
+2026-11-27 17:49:33,174 | INFO | FBI automation started
+2026-11-27 17:49:33,174 | INFO | Opening Chrome
+2026-11-27 17:49:34,527 | INFO | Reading Page: 1
+2026-11-27 17:49:34,914 | INFO | Page 1: 20 records received
+2026-11-27 17:49:35,918 | INFO | Reading Page: 2
+2026-11-27 17:49:36,162 | INFO | Page 2: 20 records received
+2026-11-27 17:49:37,163 | INFO | Reading Page: 3
+2026-11-27 17:49:37,349 | INFO | Page 3: 20 records received
+2026-11-27 17:49:38,352 | INFO | Reading Page: 4
+2026-11-27 17:49:38,523 | INFO | Page 4: 20 records received
+2026-11-27 17:49:39,524 | INFO | Reading Page: 5
+2026-11-27 17:49:39,808 | INFO | Page 5: 20 records received
+2026-11-27 17:49:40,809 | INFO | Reading Page: 6
+2026-11-27 17:49:41,140 | INFO | Page 6: 20 records received
+2026-11-27 17:49:42,140 | INFO | Reading Page: 7
+2026-11-27 17:49:42,373 | INFO | Page 7: 20 records received
+2026-11-27 17:49:43,374 | INFO | Reading Page: 8
+2026-11-27 17:49:43,541 | INFO | Page 8: 20 records received
+2026-11-27 17:49:44,542 | INFO | Reading Page: 9
+2026-11-27 17:49:44,695 | INFO | Page 9: 20 records received
+2026-11-27 17:49:45,696 | INFO | Reading Page: 10
+2026-11-27 17:49:46,016 | INFO | Page 10: 20 records received
+2026-11-27 17:49:47,018 | INFO | Reading Page: 11
+2026-11-27 17:49:47,291 | INFO | Page 11: 20 records received
+2026-11-27 17:49:48,291 | INFO | Reading Page: 12
+2026-11-27 17:49:48,602 | INFO | Page 12: 20 records received
+2026-11-27 17:49:49,604 | INFO | Reading Page: 13
+2026-11-27 17:49:49,980 | INFO | Page 13: 20 records received
+2026-11-27 17:49:50,981 | INFO | Reading Page: 14
+2026-11-27 17:49:51,194 | INFO | Page 14: 20 records received
+2026-11-27 17:49:52,195 | INFO | Reading Page: 15
+2026-11-27 17:49:52,449 | INFO | Page 15: 20 records received
+2026-11-27 17:49:53,451 | INFO | Reading Page: 16
+2026-11-27 17:49:53,784 | INFO | Page 16: 20 records received
+2026-11-27 17:49:54,785 | INFO | Reading Page: 17
+2026-11-27 17:49:55,112 | INFO | Page 17: 20 records received
+2026-11-27 17:49:56,113 | INFO | Reading Page: 18
+2026-11-27 17:49:56,118 | ERROR | Error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff760fa0f05]
+	(No symbol) [0x7ff760ea1db0]
+	(No symbol) [0x7ff760d23433]
+	(No symbol) [0x7ff760d17d7f]
+	(No symbol) [0x7ff760d29a4d]
+	(No symbol) [0x7ff760d51546]
+	(No symbol) [0x7ff760d5583f]
+	(No symbol) [0x7ff760d3bea1]
+	(No symbol) [0x7ff760d3d1d3]
+	(No symbol) [0x7ff761440f4f]
+	(No symbol) [0x7ff761467678]
+	(No symbol) [0x7ff76145af68]
+	(No symbol) [0x7ff7610be62e]
+	(No symbol) [0x7ff760eb16f3]
+	(No symbol) [0x7ff760eac304]
+	(No symbol) [0x7ff760eac494]
+	(No symbol) [0x7ff760e9509c]
+	(No symbol) [0x7fffbfd8dda7]
+	(No symbol) [0x7fffc1979c5c]
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\FBI\fbi.py", line 298, in <module>
+    records = get_fbi_records(driver)
+  File "c:\Users\secma\Desktop\Nishika\FBI\fbi.py", line 92, in get_fbi_records
+    driver.get(page_url)
+    ~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 524, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 504, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff760fa0f05]
+	(No symbol) [0x7ff760ea1db0]
+	(No symbol) [0x7ff760d23433]
+	(No symbol) [0x7ff760d17d7f]
+	(No symbol) [0x7ff760d29a4d]
+	(No symbol) [0x7ff760d51546]
+	(No symbol) [0x7ff760d5583f]
+	(No symbol) [0x7ff760d3bea1]
+	(No symbol) [0x7ff760d3d1d3]
+	(No symbol) [0x7ff761440f4f]
+	(No symbol) [0x7ff761467678]
+	(No symbol) [0x7ff76145af68]
+	(No symbol) [0x7ff7610be62e]
+	(No symbol) [0x7ff760eb16f3]
+	(No symbol) [0x7ff760eac304]
+	(No symbol) [0x7ff760eac494]
+	(No symbol) [0x7ff760e9509c]
+	(No symbol) [0x7fffbfd8dda7]
+	(No symbol) [0x7fffc1979c5c]
+
+2026-11-27 17:49:58,345 | INFO | Browser closed
+2026-11-27 17:51:07,001 | INFO | FBI automation started
+2026-11-27 17:51:07,002 | INFO | Opening Chrome
+2026-11-27 17:51:07,640 | INFO | Reading Page: 1
+2026-11-27 17:51:08,029 | INFO | Page 1: 20 records received
+2026-11-27 17:51:09,034 | INFO | Reading Page: 2
+2026-11-27 17:51:09,314 | INFO | Page 2: 20 records received
+2026-11-27 17:51:10,315 | INFO | Reading Page: 3
+2026-11-27 17:51:10,501 | INFO | Page 3: 20 records received
+2026-11-27 17:51:11,502 | INFO | Reading Page: 4
+2026-11-27 17:51:11,614 | INFO | Page 4: 20 records received
+2026-11-27 17:51:12,616 | INFO | Reading Page: 5
+2026-11-27 17:51:12,739 | INFO | Page 5: 20 records received
+2026-11-27 17:51:13,740 | INFO | Reading Page: 6
+2026-11-27 17:51:14,173 | INFO | Page 6: 20 records received
+2026-11-27 17:51:15,174 | INFO | Reading Page: 7
+2026-11-27 17:51:15,326 | INFO | Page 7: 20 records received
+2026-11-27 17:51:16,326 | INFO | Reading Page: 8
+2026-11-27 17:51:16,441 | INFO | Page 8: 20 records received
+2026-11-27 17:51:17,442 | INFO | Reading Page: 9
+2026-11-27 17:51:17,584 | INFO | Page 9: 20 records received
+2026-11-27 17:51:18,585 | INFO | Reading Page: 10
+2026-11-27 17:51:18,983 | INFO | Page 10: 20 records received
+2026-11-27 17:51:19,985 | INFO | Reading Page: 11
+2026-11-27 17:51:20,337 | INFO | Page 11: 20 records received
+2026-11-27 17:51:21,338 | INFO | Reading Page: 12
+2026-11-27 17:51:21,460 | INFO | Page 12: 20 records received
+2026-11-27 17:51:22,461 | INFO | Reading Page: 13
+2026-11-27 17:51:22,593 | INFO | Page 13: 20 records received
+2026-11-27 17:51:23,594 | INFO | Reading Page: 14
+2026-11-27 17:51:23,814 | INFO | Page 14: 20 records received
+2026-11-27 17:51:24,815 | INFO | Reading Page: 15
+2026-11-27 17:51:25,034 | INFO | Page 15: 20 records received
+2026-11-27 17:51:26,035 | INFO | Reading Page: 16
+2026-11-27 17:51:26,172 | INFO | Page 16: 20 records received
+2026-11-27 17:51:27,173 | INFO | Reading Page: 17
+2026-11-27 17:51:27,465 | INFO | Page 17: 20 records received
+2026-11-27 17:51:28,467 | INFO | Reading Page: 18
+2026-11-27 17:51:28,906 | INFO | Page 18: 20 records received
+2026-11-27 17:51:29,907 | INFO | Reading Page: 19
+2026-11-27 17:51:30,056 | INFO | Page 19: 20 records received
+2026-11-27 17:51:31,057 | INFO | Reading Page: 20
+2026-11-27 17:51:31,282 | INFO | Page 20: 20 records received
+2026-11-27 17:51:32,283 | INFO | Reading Page: 21
+2026-11-27 17:51:32,441 | INFO | Page 21: 20 records received
+2026-11-27 17:51:33,442 | INFO | Reading Page: 22
+2026-11-27 17:51:33,701 | INFO | Page 22: 20 records received
+2026-11-27 17:51:34,702 | INFO | Reading Page: 23
+2026-11-27 17:51:35,061 | INFO | Page 23: 20 records received
+2026-11-27 17:51:36,062 | INFO | Reading Page: 24
+2026-11-27 17:51:36,388 | INFO | Page 24: 20 records received
+2026-11-27 17:51:37,388 | INFO | Reading Page: 25
+2026-11-27 17:51:37,623 | INFO | Page 25: 20 records received
+2026-11-27 17:51:38,624 | INFO | Reading Page: 26
+2026-11-27 17:51:38,834 | INFO | Page 26: 20 records received
+2026-11-27 17:51:39,836 | INFO | Reading Page: 27
+2026-11-27 17:51:39,984 | INFO | Page 27: 20 records received
+2026-11-27 17:51:40,985 | INFO | Reading Page: 28
+2026-11-27 17:51:41,199 | INFO | Page 28: 20 records received
+2026-11-27 17:51:42,200 | INFO | Reading Page: 29
+2026-11-27 17:51:42,535 | INFO | Page 29: 20 records received
+2026-11-27 17:51:43,535 | INFO | Reading Page: 30
+2026-11-27 17:51:43,912 | INFO | Page 30: 20 records received
+2026-11-27 17:51:44,913 | INFO | Reading Page: 31
+2026-11-27 17:51:45,304 | INFO | Page 31: 20 records received
+2026-11-27 17:51:46,305 | INFO | Reading Page: 32
+2026-11-27 17:51:46,507 | INFO | Page 32: 20 records received
+2026-11-27 17:51:47,508 | INFO | Reading Page: 33
+2026-11-27 17:51:47,839 | INFO | Page 33: 20 records received
+2026-11-27 17:51:48,839 | INFO | Reading Page: 34
+2026-11-27 17:51:49,174 | INFO | Page 34: 20 records received
+2026-11-27 17:51:50,175 | INFO | Reading Page: 35
+2026-11-27 17:51:50,617 | INFO | Page 35: 20 records received
+2026-11-27 17:51:51,618 | INFO | Reading Page: 36
+2026-11-27 17:51:51,944 | INFO | Page 36: 20 records received
+2026-11-27 17:51:52,945 | INFO | Reading Page: 37
+2026-11-27 17:51:53,156 | INFO | Page 37: 20 records received
+2026-11-27 17:51:54,157 | INFO | Reading Page: 38
+2026-11-27 17:51:54,392 | INFO | Page 38: 20 records received
+2026-11-27 17:51:55,392 | INFO | Reading Page: 39
+2026-11-27 17:51:55,538 | INFO | Page 39: 20 records received
+2026-11-27 17:51:56,539 | INFO | Reading Page: 40
+2026-11-27 17:51:56,862 | INFO | Page 40: 20 records received
+2026-11-27 17:51:57,863 | INFO | Reading Page: 41
+2026-11-27 17:51:58,053 | INFO | Page 41: 20 records received
+2026-11-27 17:51:59,054 | INFO | Reading Page: 42
+2026-11-27 17:51:59,193 | INFO | Page 42: 20 records received
+2026-11-27 17:52:00,194 | INFO | Reading Page: 43
+2026-11-27 17:52:00,379 | INFO | Page 43: 20 records received
+2026-11-27 17:52:01,380 | INFO | Reading Page: 44
+2026-11-27 17:52:01,579 | INFO | Page 44: 20 records received
+2026-11-27 17:52:02,580 | INFO | Reading Page: 45
+2026-11-27 17:52:02,888 | INFO | Page 45: 20 records received
+2026-11-27 17:52:03,889 | INFO | Reading Page: 46
+2026-11-27 17:52:04,023 | INFO | Page 46: 20 records received
+2026-11-27 17:52:05,024 | INFO | Reading Page: 47
+2026-11-27 17:52:05,175 | INFO | Page 47: 20 records received
+2026-11-27 17:52:06,176 | INFO | Reading Page: 48
+2026-11-27 17:52:06,307 | INFO | Page 48: 20 records received
+2026-11-27 17:52:07,307 | INFO | Reading Page: 49
+2026-11-27 17:52:07,445 | INFO | Page 49: 20 records received
+2026-11-27 17:52:08,446 | INFO | Reading Page: 50
+2026-11-27 17:52:08,651 | INFO | Page 50: 20 records received
+2026-11-27 17:52:09,651 | INFO | Reading Page: 51
+2026-11-27 17:52:09,869 | INFO | Page 51: 20 records received
+2026-11-27 17:52:10,869 | INFO | Reading Page: 52
+2026-11-27 17:52:11,195 | INFO | Page 52: 20 records received
+2026-11-27 17:52:12,196 | INFO | Reading Page: 53
+2026-11-27 17:52:12,389 | INFO | Page 53: 20 records received
+2026-11-27 17:52:13,390 | INFO | Reading Page: 54
+2026-11-27 17:52:13,757 | INFO | Page 54: 20 records received
+2026-11-27 17:52:14,758 | INFO | Reading Page: 55
+2026-11-27 17:52:14,961 | INFO | Page 55: 20 records received
+2026-11-27 17:52:15,962 | INFO | Reading Page: 56
+2026-11-27 17:52:16,110 | INFO | Page 56: 20 records received
+2026-11-27 17:52:17,111 | INFO | Reading Page: 57
+2026-11-27 17:52:17,327 | INFO | Page 57: 20 records received
+2026-11-27 17:52:18,327 | INFO | Reading Page: 58
+2026-11-27 17:52:18,522 | INFO | Page 58: 20 records received
+2026-11-27 17:52:19,523 | INFO | Reading Page: 59
+2026-11-27 17:52:19,797 | INFO | Page 59: 20 records received
+2026-11-27 17:52:20,798 | INFO | Reading Page: 60
+2026-11-27 17:52:20,936 | INFO | Page 60: 20 records received
+2026-11-27 17:52:21,937 | INFO | Reading Page: 61
+2026-11-27 17:52:22,151 | INFO | Page 61: 20 records received
+2026-11-27 17:52:23,152 | INFO | Reading Page: 62
+2026-11-27 17:52:23,490 | INFO | Page 62: 20 records received
+2026-11-27 17:52:24,491 | INFO | Reading Page: 63
+2026-11-27 17:52:24,716 | INFO | Page 63: 20 records received
+2026-11-27 17:52:25,717 | INFO | Reading Page: 64
+2026-11-27 17:52:25,910 | INFO | Page 64: 20 records received
+2026-11-27 17:52:26,911 | INFO | Reading Page: 65
+2026-11-27 17:52:27,110 | INFO | Page 65: 3 records received
+2026-11-27 17:52:27,110 | INFO | Total Records Collected: 1283
+2026-11-27 17:52:27,942 | INFO | New Records Added: 1283
+2026-11-27 17:52:27,943 | INFO | Total Excel Records: 1283
+2026-11-27 17:52:27,944 | INFO | FBI automation completed successfully
+2026-11-27 17:52:30,127 | INFO | Browser closed
+2026-11-27 17:58:28,355 | INFO | FBI automation started
+2026-11-27 17:58:28,355 | INFO | Opening Chrome
+2026-11-27 17:58:29,134 | INFO | Reading Page: 1
+2026-11-27 17:58:29,449 | INFO | Page 1: 20 records received
+2026-11-27 17:58:30,450 | INFO | Reading Page: 2
+2026-11-27 17:58:30,558 | INFO | Page 2: 20 records received
+2026-11-27 17:58:31,560 | INFO | Reading Page: 3
+2026-11-27 17:58:31,685 | INFO | Page 3: 20 records received
+2026-11-27 17:58:32,686 | INFO | Reading Page: 4
+2026-11-27 17:58:32,799 | INFO | Page 4: 20 records received
+2026-11-27 17:58:33,800 | INFO | Reading Page: 5
+2026-11-27 17:58:33,916 | INFO | Page 5: 20 records received
+2026-11-27 17:58:34,917 | INFO | Reading Page: 6
+2026-11-27 17:58:35,041 | INFO | Page 6: 20 records received
+2026-11-27 17:58:36,042 | INFO | Reading Page: 7
+2026-11-27 17:58:36,166 | INFO | Page 7: 20 records received
+2026-11-27 17:58:37,167 | INFO | Reading Page: 8
+2026-11-27 17:58:37,319 | INFO | Page 8: 20 records received
+2026-11-27 17:58:38,320 | INFO | Reading Page: 9
+2026-11-27 17:58:38,469 | INFO | Page 9: 20 records received
+2026-11-27 17:58:39,470 | INFO | Reading Page: 10
+2026-11-27 17:58:39,600 | INFO | Page 10: 20 records received
+2026-11-27 17:58:40,601 | INFO | Reading Page: 11
+2026-11-27 17:58:40,742 | INFO | Page 11: 20 records received
+2026-11-27 17:58:41,744 | INFO | Reading Page: 12
+2026-11-27 17:58:41,866 | INFO | Page 12: 20 records received
+2026-11-27 17:58:42,867 | INFO | Reading Page: 13
+2026-11-27 17:58:43,015 | INFO | Page 13: 20 records received
+2026-11-27 17:58:44,016 | INFO | Reading Page: 14
+2026-11-27 17:58:44,167 | INFO | Page 14: 20 records received
+2026-11-27 17:58:45,168 | INFO | Reading Page: 15
+2026-11-27 17:58:45,324 | INFO | Page 15: 20 records received
+2026-11-27 17:58:46,325 | INFO | Reading Page: 16
+2026-11-27 17:58:46,501 | INFO | Page 16: 20 records received
+2026-11-27 17:58:47,502 | INFO | Reading Page: 17
+2026-11-27 17:58:47,653 | INFO | Page 17: 20 records received
+2026-11-27 17:58:48,654 | INFO | Reading Page: 18
+2026-11-27 17:58:49,018 | INFO | Page 18: 20 records received
+2026-11-27 17:58:50,019 | INFO | Reading Page: 19
+2026-11-27 17:58:50,351 | INFO | Page 19: 20 records received
+2026-11-27 17:58:51,351 | INFO | Reading Page: 20
+2026-11-27 17:58:51,553 | INFO | Page 20: 20 records received
+2026-11-27 17:58:52,553 | INFO | Reading Page: 21
+2026-11-27 17:58:52,915 | INFO | Page 21: 20 records received
+2026-11-27 17:58:53,916 | INFO | Reading Page: 22
+2026-11-27 17:58:54,754 | INFO | Page 22: 20 records received
+2026-11-27 17:58:55,755 | INFO | Reading Page: 23
+2026-11-27 17:58:56,045 | INFO | Page 23: 20 records received
+2026-11-27 17:58:57,046 | INFO | Reading Page: 24
+2026-11-27 17:58:57,412 | INFO | Page 24: 20 records received
+2026-11-27 17:58:58,413 | INFO | Reading Page: 25
+2026-11-27 17:58:58,608 | INFO | Page 25: 20 records received
+2026-11-27 17:58:59,609 | INFO | Reading Page: 26
+2026-11-27 17:58:59,816 | INFO | Page 26: 20 records received
+2026-11-27 17:59:00,816 | INFO | Reading Page: 27
+2026-11-27 17:59:01,202 | INFO | Page 27: 20 records received
+2026-11-27 17:59:02,203 | INFO | Reading Page: 28
+2026-11-27 17:59:02,655 | INFO | Page 28: 20 records received
+2026-11-27 17:59:03,656 | INFO | Reading Page: 29
+2026-11-27 17:59:03,972 | INFO | Page 29: 20 records received
+2026-11-27 17:59:04,973 | INFO | Reading Page: 30
+2026-11-27 17:59:05,316 | INFO | Page 30: 20 records received
+2026-11-27 17:59:06,317 | INFO | Reading Page: 31
+2026-11-27 17:59:06,731 | INFO | Page 31: 20 records received
+2026-11-27 17:59:07,732 | INFO | Reading Page: 32
+2026-11-27 17:59:07,934 | INFO | Page 32: 20 records received
+2026-11-27 17:59:08,935 | INFO | Reading Page: 33
+2026-11-27 17:59:09,298 | INFO | Page 33: 20 records received
+2026-11-27 17:59:10,299 | INFO | Reading Page: 34
+2026-11-27 17:59:10,626 | INFO | Page 34: 20 records received
+2026-11-27 17:59:11,628 | INFO | Reading Page: 35
+2026-11-27 17:59:11,956 | INFO | Page 35: 20 records received
+2026-11-27 17:59:12,957 | INFO | Reading Page: 36
+2026-11-27 17:59:13,253 | INFO | Page 36: 20 records received
+2026-11-27 17:59:14,254 | INFO | Reading Page: 37
+2026-11-27 17:59:14,557 | INFO | Page 37: 20 records received
+2026-11-27 17:59:15,559 | INFO | Reading Page: 38
+2026-11-27 17:59:15,859 | INFO | Page 38: 20 records received
+2026-11-27 17:59:16,860 | INFO | Reading Page: 39
+2026-11-27 17:59:17,197 | INFO | Page 39: 20 records received
+2026-11-27 17:59:18,197 | INFO | Reading Page: 40
+2026-11-27 17:59:18,511 | INFO | Page 40: 20 records received
+2026-11-27 17:59:19,512 | INFO | Reading Page: 41
+2026-11-27 17:59:19,752 | INFO | Page 41: 20 records received
+2026-11-27 17:59:20,753 | INFO | Reading Page: 42
+2026-11-27 17:59:20,963 | INFO | Page 42: 20 records received
+2026-11-27 17:59:21,964 | INFO | Reading Page: 43
+2026-11-27 17:59:22,160 | INFO | Page 43: 20 records received
+2026-11-27 17:59:23,161 | INFO | Reading Page: 44
+2026-11-27 17:59:23,361 | INFO | Page 44: 20 records received
+2026-11-27 17:59:24,361 | INFO | Reading Page: 45
+2026-11-27 17:59:24,648 | INFO | Page 45: 20 records received
+2026-11-27 17:59:25,649 | INFO | Reading Page: 46
+2026-11-27 17:59:25,983 | INFO | Page 46: 20 records received
+2026-11-27 17:59:26,984 | INFO | Reading Page: 47
+2026-11-27 17:59:27,178 | INFO | Page 47: 20 records received
+2026-11-27 17:59:28,179 | INFO | Reading Page: 48
+2026-11-27 17:59:28,365 | INFO | Page 48: 20 records received
+2026-11-27 17:59:29,366 | INFO | Reading Page: 49
+2026-11-27 17:59:29,670 | INFO | Page 49: 20 records received
+2026-11-27 17:59:30,671 | INFO | Reading Page: 50
+2026-11-27 17:59:30,887 | INFO | Page 50: 20 records received
+2026-11-27 17:59:31,887 | INFO | Reading Page: 51
+2026-11-27 17:59:32,086 | INFO | Page 51: 20 records received
+2026-11-27 17:59:33,087 | INFO | Reading Page: 52
+2026-11-27 17:59:33,464 | INFO | Page 52: 20 records received
+2026-11-27 17:59:34,465 | INFO | Reading Page: 53
+2026-11-27 17:59:34,689 | INFO | Page 53: 20 records received
+2026-11-27 17:59:35,690 | INFO | Reading Page: 54
+2026-11-27 17:59:36,026 | INFO | Page 54: 20 records received
+2026-11-27 17:59:37,027 | INFO | Reading Page: 55
+2026-11-27 17:59:37,226 | INFO | Page 55: 20 records received
+2026-11-27 17:59:38,227 | INFO | Reading Page: 56
+2026-11-27 17:59:38,433 | INFO | Page 56: 20 records received
+2026-11-27 17:59:39,433 | INFO | Reading Page: 57
+2026-11-27 17:59:39,638 | INFO | Page 57: 20 records received
+2026-11-27 17:59:40,638 | INFO | Reading Page: 58
+2026-11-27 17:59:40,907 | INFO | Page 58: 20 records received
+2026-11-27 17:59:41,909 | INFO | Reading Page: 59
+2026-11-27 17:59:42,269 | INFO | Page 59: 20 records received
+2026-11-27 17:59:43,270 | INFO | Reading Page: 60
+2026-11-27 17:59:43,501 | INFO | Page 60: 20 records received
+2026-11-27 17:59:44,502 | INFO | Reading Page: 61
+2026-11-27 17:59:44,714 | INFO | Page 61: 20 records received
+2026-11-27 17:59:45,715 | INFO | Reading Page: 62
+2026-11-27 17:59:45,997 | INFO | Page 62: 20 records received
+2026-11-27 17:59:46,998 | INFO | Reading Page: 63
+2026-11-27 17:59:47,195 | INFO | Page 63: 20 records received
+2026-11-27 17:59:48,197 | INFO | Reading Page: 64
+2026-11-27 17:59:48,395 | INFO | Page 64: 20 records received
+2026-11-27 17:59:49,396 | INFO | Reading Page: 65
+2026-11-27 17:59:49,586 | INFO | Page 65: 3 records received
+2026-11-27 17:59:49,586 | INFO | Total Records Collected: 1283
+2026-11-27 17:59:50,753 | INFO | New Records Added: 0
+2026-11-27 17:59:50,754 | INFO | Total Excel Records: 1283
+2026-11-27 17:59:50,755 | INFO | FBI automation completed successfully
+2026-11-27 17:59:52,932 | INFO | Browser closed

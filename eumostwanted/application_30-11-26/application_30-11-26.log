@@ -1,0 +1,98 @@
+2026-11-30 15:48:39,409 | INFO | EU Most Wanted automation started
+2026-11-30 15:48:39,409 | INFO | Opening Chrome
+2026-11-30 15:48:43,865 | INFO | Opening EU Most Wanted website
+2026-11-30 15:48:50,319 | INFO | Website page loaded
+2026-11-30 15:48:50,340 | INFO | Website source information collected
+2026-11-30 15:48:51,961 | INFO | Total Excel Records: 1
+2026-11-30 15:48:51,962 | INFO | EU Most Wanted automation completed
+2026-11-30 15:48:54,220 | INFO | Browser closed
+2026-11-30 15:49:16,683 | INFO | EU Most Wanted automation started
+2026-11-30 15:49:16,684 | INFO | Opening Chrome
+2026-11-30 15:49:17,961 | INFO | Opening EU Most Wanted website
+2026-11-30 15:49:24,371 | INFO | Website page loaded
+2026-11-30 15:49:24,371 | INFO | Website source information collected
+2026-11-30 15:49:24,982 | INFO | Total Excel Records: 1
+2026-11-30 15:49:24,982 | INFO | EU Most Wanted automation completed
+2026-11-30 15:49:27,246 | INFO | Browser closed
+2026-11-30 15:59:41,942 | INFO | EU Most Wanted automation started
+2026-11-30 15:59:41,943 | INFO | Profile URL: https://eumostwanted.eu/#/osei-ntiamoah-stephen
+2026-11-30 15:59:46,167 | INFO | Website opened successfully
+2026-11-30 15:59:46,794 | INFO | Crime: Rape
+2026-11-30 15:59:46,794 | INFO | Wanted by: Finland
+2026-11-30 15:59:46,794 | INFO | Case status: Ongoing investigation
+2026-11-30 15:59:46,795 | INFO | Published date: 
+2026-11-30 15:59:46,795 | INFO | Last modified: 
+2026-11-30 15:59:46,795 | INFO | Excel file created: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 15:59:49,018 | INFO | Browser closed
+2026-11-30 15:59:49,018 | INFO | EU Most Wanted automation finished
+2026-11-30 16:04:00,805 - INFO - EU Most Wanted automation started
+2026-11-30 16:04:00,805 - INFO - Website: https://eumostwanted.eu/
+2026-11-30 16:04:00,805 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:04:00,805 - INFO - Log File: C:\Users\secma\Desktop\Nishika\eumostwanted\application_30-11-26\application_30-11-26.log
+2026-11-30 16:04:01,088 - INFO - Existing Excel file loaded successfully
+2026-11-30 16:04:02,309 - INFO - Opening EU Most Wanted profile
+2026-11-30 16:04:36,148 - ERROR - Error occurred: Message: 
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\US secrete\US_wanted.py", line 107, in <module>
+    wait.until(
+    ~~~~~~~~~~^
+        lambda d: "CRIME:" in d.find_element(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            By.TAG_NAME, "body"
+            ^^^^^^^^^^^^^^^^^^^
+        ).text.upper()
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+2026-11-30 16:04:38,377 - INFO - Browser closed
+2026-11-30 16:04:38,439 - INFO - New records added: 0
+2026-11-30 16:04:38,440 - INFO - Total records in Excel: 1
+2026-11-30 16:04:38,440 - INFO - Excel saved successfully: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:09:59,926 - INFO - EU Most Wanted automation started
+2026-11-30 16:09:59,927 - INFO - Website: https://eumostwanted.eu/list
+2026-11-30 16:09:59,927 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:09:59,927 - INFO - Log File: C:\Users\secma\Desktop\Nishika\eumostwanted\application_30-11-26\application_30-11-26.log
+2026-11-30 16:10:00,614 - INFO - Opening listing page: 1
+2026-11-30 16:10:10,331 - INFO - No more listing cards found
+2026-11-30 16:10:12,519 - INFO - Browser closed
+2026-11-30 16:10:12,767 - INFO - Total records collected: 0
+2026-11-30 16:10:12,767 - INFO - Total pages checked: 0
+2026-11-30 16:10:12,767 - INFO - Excel saved successfully: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:12:46,865 - INFO - EU Most Wanted automation started
+2026-11-30 16:12:46,865 - INFO - Website: https://eumostwanted.eu/list
+2026-11-30 16:12:46,865 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:12:47,500 - INFO - Opening listing page: https://eumostwanted.eu/list
+2026-11-30 16:12:52,654 - INFO - Listing containers found: 0
+2026-11-30 16:12:52,655 - ERROR - No listing containers found
+2026-11-30 16:12:54,872 - INFO - Browser closed
+2026-11-30 16:12:55,088 - INFO - Total case records collected: 0
+2026-11-30 16:12:55,089 - INFO - Excel saved: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:17:42,371 - INFO - EU Most Wanted automation started
+2026-11-30 16:17:42,371 - INFO - Website: https://eumostwanted.eu/list
+2026-11-30 16:17:42,371 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:17:43,033 - INFO - Opening listing page: https://eumostwanted.eu/list
+2026-11-30 16:17:52,682 - INFO - Page title: EU Most Wanted - Help us find them
+2026-11-30 16:17:52,683 - INFO - Headings found: 1
+2026-11-30 16:17:54,872 - INFO - Browser closed
+2026-11-30 16:17:55,139 - INFO - Total records: 1
+2026-11-30 16:17:55,139 - INFO - Excel saved: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:23:54,738 - INFO - Creating hardcoded format...
+2026-11-30 16:23:54,739 - INFO - Hardcoded format created successfully
+2026-11-30 16:23:54,740 - INFO - Opening EU Most Wanted website...
+2026-11-30 16:24:15,962 - INFO - Website opened successfully
+2026-11-30 16:24:15,962 - INFO - Website Title: EU Most Wanted - Help us find them
+2026-11-30 16:24:15,963 - INFO - Creating Excel workbook...
+2026-11-30 16:24:16,229 - INFO - Excel file created successfully
+2026-11-30 16:24:16,230 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx
+2026-11-30 16:25:25,806 - INFO - Creating hardcoded format...
+2026-11-30 16:25:25,808 - INFO - Hardcoded format created successfully
+2026-11-30 16:25:25,808 - INFO - Opening EU Most Wanted website...
+2026-11-30 16:25:28,290 - INFO - Website opened successfully
+2026-11-30 16:25:28,290 - INFO - Website Title: EU Most Wanted - Help us find them
+2026-11-30 16:25:28,291 - INFO - Creating Excel workbook...
+2026-11-30 16:25:28,645 - INFO - Excel file created successfully
+2026-11-30 16:25:28,645 - INFO - Output File: C:\Users\secma\Desktop\Nishika\eumostwanted\EU_Most_Wanted.xlsx

@@ -1,0 +1,118 @@
+2026-11-26 15:44:10,945 - INFO - US Secret Service automation started
+2026-11-26 15:44:10,945 - INFO - Website: https://www.secretservice.gov/investigations/mostwanted
+2026-11-26 15:44:10,945 - INFO - Output File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\US_Secret_Service_Most_Wanted.xlsx
+2026-11-26 15:44:10,945 - INFO - Log File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\application_26-11-26\application_26-11-26.log
+2026-11-26 15:44:10,948 - INFO - No previous Excel file found
+2026-11-26 15:44:19,739 - INFO - Opening US Secret Service website
+2026-11-26 15:44:22,984 - INFO - Website opened successfully
+2026-11-26 15:44:23,466 - INFO - Total profiles found: 32
+2026-11-26 15:44:23,466 - INFO - Opening profile 1: https://www.secretservice.gov/investigations/mostwanted/ivanov
+2026-11-26 15:44:24,367 - INFO - Processing: Sergey Sergeevich Ivanov
+2026-11-26 15:44:24,618 - INFO - Successfully scraped: Sergey Sergeevich Ivanov
+2026-11-26 15:44:24,618 - INFO - Opening profile 2: https://www.secretservice.gov/investigations/mostwanted/shakhmametov
+2026-11-26 15:44:25,816 - INFO - Processing: Timur Kamilevich Shakhmametov
+2026-11-26 15:44:26,011 - INFO - Successfully scraped: Timur Kamilevich Shakhmametov
+2026-11-26 15:44:26,011 - INFO - Opening profile 3: https://www.secretservice.gov/investigations/mostwanted/kulkov
+2026-11-26 15:44:26,741 - INFO - Processing: Denis Gennadievich Kulkov
+2026-11-26 15:44:26,983 - INFO - Successfully scraped: Denis Gennadievich Kulkov
+2026-11-26 15:44:26,983 - INFO - Opening profile 4: https://www.secretservice.gov/investigations/mostwanted/miraserda
+2026-11-26 15:44:27,811 - INFO - Processing: Aleksandr Mira Serda
+2026-11-26 15:44:28,100 - INFO - Successfully scraped: Aleksandr Mira Serda
+2026-11-26 15:44:28,101 - INFO - Opening profile 5: https://www.secretservice.gov/investigations/mostwanted/li
+2026-11-26 15:44:28,828 - INFO - Processing: Daren Li
+2026-11-26 15:44:29,062 - INFO - Successfully scraped: Daren Li
+2026-11-26 15:44:29,062 - INFO - Opening profile 6: https://www.secretservice.gov/investigations/mostwanted/kadariya
+2026-11-26 15:44:29,786 - INFO - Processing: Volodymyr Iuriyovych Kadariya
+2026-11-26 15:44:29,988 - INFO - Successfully scraped: Volodymyr Iuriyovych Kadariya
+2026-11-26 15:44:29,990 - INFO - Opening profile 7: https://www.secretservice.gov/investigations/mostwanted/ieremenko
+2026-11-26 15:44:30,719 - INFO - Processing: Oleksandr Vitalyevich Ieremenko
+2026-11-26 15:44:30,944 - INFO - Successfully scraped: Oleksandr Vitalyevich Ieremenko
+2026-11-26 15:44:30,944 - INFO - Opening profile 8: https://www.secretservice.gov/investigations/mostwanted/radchenko
+2026-11-26 15:44:31,816 - INFO - Processing: Artem Viacheslavovich Radchenko
+2026-11-26 15:44:32,043 - INFO - Successfully scraped: Artem Viacheslavovich Radchenko
+2026-11-26 15:44:32,044 - INFO - Opening profile 9: https://www.secretservice.gov/investigations/mostwanted/stigal
+2026-11-26 15:44:32,816 - INFO - Processing: Tim Vakhaevich Stigal
+2026-11-26 15:44:33,050 - INFO - Successfully scraped: Tim Vakhaevich Stigal
+2026-11-26 15:44:33,051 - INFO - Opening profile 10: https://www.secretservice.gov/investigations/mostwanted/kovalev
+2026-11-26 15:44:33,847 - INFO - Processing: Vitaly Nikolayevich Kovalev
+2026-11-26 15:44:33,977 - INFO - Successfully scraped: Vitaly Nikolayevich Kovalev
+2026-11-26 15:44:33,978 - INFO - Opening profile 11: https://www.secretservice.gov/investigations/mostwanted/tserkovnyi
+2026-11-26 15:44:35,161 - INFO - Processing: Oleksandr Tserkovnyi
+2026-11-26 15:44:35,281 - INFO - Successfully scraped: Oleksandr Tserkovnyi
+2026-11-26 15:44:35,281 - INFO - Opening profile 12: https://www.secretservice.gov/investigations/mostwanted/stroganov
+2026-11-26 15:44:38,746 - INFO - Processing: Aleksey Timofeyevich Stroganov
+2026-11-26 15:44:38,850 - INFO - Successfully scraped: Aleksey Timofeyevich Stroganov
+2026-11-26 15:44:38,851 - INFO - Opening profile 13: https://www.secretservice.gov/investigations/mostwanted/bystrov
+2026-11-26 15:44:40,843 - INFO - Processing: Oleksii Volodymyrovych Bystrov
+2026-11-26 15:44:40,965 - INFO - Successfully scraped: Oleksii Volodymyrovych Bystrov
+2026-11-26 15:44:40,966 - INFO - Opening profile 14: https://www.secretservice.gov/investigations/mostwanted/tarasov
+2026-11-26 15:44:41,706 - INFO - Processing: Andrei Vladimirovich Tarasov
+2026-11-26 15:44:41,902 - INFO - Successfully scraped: Andrei Vladimirovich Tarasov
+2026-11-26 15:44:41,903 - INFO - Opening profile 15: https://www.secretservice.gov/investigations/mostwanted/radovanovic
+2026-11-26 15:44:42,697 - INFO - Processing: Nemanja Radovanovic
+2026-11-26 15:44:42,951 - INFO - Successfully scraped: Nemanja Radovanovic
+2026-11-26 15:44:42,951 - INFO - Opening profile 16: https://www.secretservice.gov/investigations/mostwanted/rytikov
+2026-11-26 15:44:43,840 - INFO - Processing: Mykhaylo Sergiyovich Rytikov
+2026-11-26 15:44:44,033 - INFO - Successfully scraped: Mykhaylo Sergiyovich Rytikov
+2026-11-26 15:44:44,033 - INFO - Opening profile 17: https://www.secretservice.gov/investigations/mostwanted/kalinin
+2026-11-26 15:44:44,800 - INFO - Processing: Alexander Sergeevich Kalinin
+2026-11-26 15:44:44,981 - INFO - Successfully scraped: Alexander Sergeevich Kalinin
+2026-11-26 15:44:44,981 - INFO - Opening profile 18: https://www.secretservice.gov/investigations/mostwanted/kotov
+2026-11-26 15:44:45,648 - INFO - Processing: Roman Sergeevich Kotov
+2026-11-26 15:44:45,847 - INFO - Successfully scraped: Roman Sergeevich Kotov
+2026-11-26 15:44:45,847 - INFO - Opening profile 19: https://www.secretservice.gov/investigations/mostwanted/turchynov
+2026-11-26 15:44:46,846 - INFO - Processing: Ivan Sergiyovich Turchynov
+2026-11-26 15:44:46,991 - INFO - Successfully scraped: Ivan Sergiyovich Turchynov
+2026-11-26 15:44:46,992 - INFO - Opening profile 20: https://www.secretservice.gov/investigations/mostwanted/besciokov
+2026-11-26 15:44:47,684 - INFO - Processing: Aleksej Besciokov
+2026-11-26 15:44:47,902 - INFO - Successfully scraped: Aleksej Besciokov
+2026-11-26 15:44:47,902 - INFO - Opening profile 21: https://www.secretservice.gov/investigations/mostwanted/lefterov
+2026-11-26 15:44:48,685 - INFO - Processing: Alexander Lefterov
+2026-11-26 15:44:48,843 - INFO - Successfully scraped: Alexander Lefterov
+2026-11-26 15:44:48,843 - INFO - Opening profile 22: https://www.secretservice.gov/investigations/mostwanted/bilyuchenko
+2026-11-26 15:44:49,627 - INFO - Processing: Aleksey Viktorovich Bilyuchenko
+2026-11-26 15:44:49,817 - INFO - Successfully scraped: Aleksey Viktorovich Bilyuchenko
+2026-11-26 15:44:49,817 - INFO - Opening profile 23: https://www.secretservice.gov/investigations/mostwanted/manokhin
+2026-11-26 15:44:50,501 - INFO - Processing: Farkhad Rauf Ogly Manokhin
+2026-11-26 15:44:50,732 - INFO - Successfully scraped: Farkhad Rauf Ogly Manokhin
+2026-11-26 15:44:50,733 - INFO - Opening profile 24: https://www.secretservice.gov/investigations/mostwanted/sokolov
+2026-11-26 15:44:51,456 - INFO - Processing: Leonid Vladimirovich Sokolov
+2026-11-26 15:44:51,655 - INFO - Successfully scraped: Leonid Vladimirovich Sokolov
+2026-11-26 15:44:51,656 - INFO - Opening profile 25: https://www.secretservice.gov/investigations/mostwanted/matrosov
+2026-11-26 15:44:52,367 - INFO - Processing: Evgenii Gennadievich Matrosov
+2026-11-26 15:44:52,554 - INFO - Successfully scraped: Evgenii Gennadievich Matrosov
+2026-11-26 15:44:52,555 - INFO - Opening profile 26: https://www.secretservice.gov/investigations/mostwanted/tulloch
+2026-11-26 15:44:53,661 - INFO - Processing: Rashawd Lamar Tulloch
+2026-11-26 15:44:53,853 - INFO - Successfully scraped: Rashawd Lamar Tulloch
+2026-11-26 15:44:53,853 - INFO - Opening profile 27: https://www.secretservice.gov/investigations/mostwanted/dubovoy
+2026-11-26 15:44:54,651 - INFO - Processing: Pavel Pavlovich Dubovoy
+2026-11-26 15:44:54,835 - INFO - Successfully scraped: Pavel Pavlovich Dubovoy
+2026-11-26 15:44:54,835 - INFO - Opening profile 28: https://www.secretservice.gov/investigations/mostwanted/potekhin
+2026-11-26 15:44:55,628 - INFO - Processing: Danil Potekhin
+2026-11-26 15:44:55,731 - INFO - Successfully scraped: Danil Potekhin
+2026-11-26 15:44:55,731 - INFO - Opening profile 29: https://www.secretservice.gov/investigations/mostwanted/karasavidi
+2026-11-26 15:44:56,617 - INFO - Processing: Dmitrii Vadimovich Karasavidi
+2026-11-26 15:44:56,729 - INFO - Successfully scraped: Dmitrii Vadimovich Karasavidi
+2026-11-26 15:44:56,729 - INFO - Opening profile 30: https://www.secretservice.gov/investigations/mostwanted/iyamu
+2026-11-26 15:44:57,428 - INFO - Processing: Egbe Tony Iyamu
+2026-11-26 15:44:57,649 - INFO - Successfully scraped: Egbe Tony Iyamu
+2026-11-26 15:44:57,650 - INFO - Opening profile 31: https://www.secretservice.gov/investigations/mostwanted/jimenez
+2026-11-26 15:44:58,399 - INFO - Processing: Allan Esteban Hidalgo Jimenez
+2026-11-26 15:44:58,613 - INFO - Successfully scraped: Allan Esteban Hidalgo Jimenez
+2026-11-26 15:44:58,614 - INFO - Opening profile 32: https://www.secretservice.gov/investigations/mostwanted/abdelghani
+2026-11-26 15:44:59,298 - INFO - Processing: Ahmed Yassine Abdelghani
+2026-11-26 15:44:59,470 - INFO - Successfully scraped: Ahmed Yassine Abdelghani
+2026-11-26 15:45:01,800 - INFO - Browser closed
+2026-11-26 15:45:02,261 - INFO - New records added: 32
+2026-11-26 15:45:02,261 - INFO - Total records in Excel: 32
+2026-11-26 15:45:02,261 - INFO - Excel saved successfully: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\US_Secret_Service_Most_Wanted.xlsx
+2026-11-26 16:12:44,086 - INFO - US Secret Service automation started
+2026-11-26 16:12:44,086 - INFO - Website: https://www.secretservice.gov/investigations/mostwanted
+2026-11-26 16:12:44,086 - INFO - Output File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\US_Secret_Service_Most_Wanted.xlsx
+2026-11-26 16:12:44,086 - INFO - Log File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\application_26-11-26\application_26-11-26.log
+2026-11-26 16:12:44,232 - INFO - Existing Excel file loaded successfully
+2026-11-26 16:13:06,318 - INFO - US Secret Service automation started
+2026-11-26 16:13:06,318 - INFO - Website: https://www.secretservice.gov/investigations/mostwanted
+2026-11-26 16:13:06,318 - INFO - Output File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\US_Secret_Service_Most_Wanted.xlsx
+2026-11-26 16:13:06,318 - INFO - Log File: C:\Users\secma\Desktop\Nishika\US secrete\US_secrete\application_26-11-26\application_26-11-26.log
+2026-11-26 16:13:06,547 - INFO - Existing Excel file loaded successfully

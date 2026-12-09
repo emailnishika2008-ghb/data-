@@ -1,0 +1,321 @@
+2026-11-30 16:43:06,519 - INFO - World Bank automation started
+2026-11-30 16:43:06,519 - INFO - Website: https://www.worldbank.org/en/projects-operations/procurement/debarred-firms
+2026-11-30 16:43:06,519 - INFO - Output File: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 16:43:06,532 - INFO - Opening World Bank website
+2026-11-30 16:43:23,965 - INFO - Page title: World Bank Listing of Ineligible Firms and Individuals
+2026-11-30 16:43:24,027 - ERROR - Automation error: World Bank debarment table not found
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 146, in <module>
+    raise Exception(
+        "World Bank debarment table not found"
+    )
+Exception: World Bank debarment table not found
+2026-11-30 16:43:26,276 - INFO - Browser closed
+2026-11-30 16:43:26,296 - ERROR - No records found. Existing Excel was not changed.
+2026-11-30 16:47:30,194 - INFO - World Bank automation started
+2026-11-30 16:47:30,195 - INFO - Website: https://projects.worldbank.org/en/projects-operations/procurement/debarred-firms
+2026-11-30 16:47:30,195 - INFO - Output File: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 16:47:30,206 - INFO - Opening World Bank website
+2026-11-30 16:47:34,079 - INFO - Page title: World Bank Listing of Ineligible Firms and Individuals
+2026-11-30 16:47:34,157 - INFO - Frames found: 1
+2026-11-30 16:47:34,206 - INFO - Checking frame 1
+2026-11-30 16:47:39,225 - ERROR - World Bank debarment table not found
+2026-11-30 16:47:39,372 - INFO - Debug screenshot saved: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\application_30-11-26\World_Bank_debug.png
+2026-11-30 16:47:41,579 - INFO - Browser closed
+2026-11-30 16:47:41,582 - ERROR - No records extracted. Existing Excel was not changed.
+2026-11-30 16:48:48,322 - INFO - World Bank automation started
+2026-11-30 16:48:48,322 - INFO - Website: https://www.worldbank.org/en/projects-operations/procurement/debarred-firms
+2026-11-30 16:48:48,322 - INFO - Output File: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 16:48:48,322 - INFO - Sending request to World Bank website
+2026-11-30 16:48:49,860 - INFO - Website response status: 200
+2026-11-30 16:48:49,893 - INFO - Total HTML tables found: 1
+2026-11-30 16:48:49,894 - ERROR - Automation error: Debarment table not found in downloaded HTML
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 131, in <module>
+    raise Exception(
+        "Debarment table not found in downloaded HTML"
+    )
+Exception: Debarment table not found in downloaded HTML
+2026-11-30 16:48:49,896 - ERROR - No records found. Existing Excel was not changed.
+2026-11-30 16:51:28,218 - INFO - World Bank automation started
+2026-11-30 16:51:28,218 - INFO - Opening World Bank website
+2026-11-30 16:51:33,693 - INFO - Website opened successfully
+2026-11-30 16:51:33,693 - INFO - Searching for the sanctions table
+2026-11-30 16:51:33,801 - INFO - Checking page/frame 0: 1 tables found
+2026-11-30 16:51:34,018 - INFO - Checking page/frame 1: 0 tables found
+2026-11-30 16:51:34,020 - ERROR - Automation error: World Bank sanctions table was not found in the page or its frames
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 159, in <module>
+    raise Exception("World Bank sanctions table was not found in the page or its frames")
+Exception: World Bank sanctions table was not found in the page or its frames
+2026-11-30 16:51:36,222 - INFO - Automation process ended
+2026-11-30 16:55:27,416 - INFO - World Bank automation started
+2026-11-30 16:55:28,166 - INFO - Opening World Bank website
+2026-11-30 16:57:28,185 - ERROR - World Bank automation error: HTTPConnectionPool(host='localhost', port=60693): Read timed out. (read timeout=120)
+Traceback (most recent call last):
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 571, in getresponse
+    httplib_response = super().getresponse()
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 60, in <module>
+    driver.get(WEBSITE_URL)
+    ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 524, in get
+    self.execute(Command.GET, {"url": url})
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 501, in execute
+    response = cast(RemoteConnection, self.command_executor).execute(driver_command, params)
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\remote_connection.py", line 407, in execute
+    return self._request(command_info[0], url, body=data)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\remote_connection.py", line 431, in _request
+    response = self._conn.request(method, url, body=body, headers=headers, timeout=self._client_config.timeout)
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\_request_methods.py", line 143, in request
+    return self.request_encode_body(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        method, url, fields=fields, headers=headers, **urlopen_kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\_request_methods.py", line 278, in request_encode_body
+    return self.urlopen(method, url, **extra_kw)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\poolmanager.py", line 457, in urlopen
+    response = conn.urlopen(method, u.request_uri, **kw)
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\retry.py", line 498, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 536, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=60693): Read timed out. (read timeout=120)
+2026-11-30 16:57:31,107 - INFO - World Bank automation ended
+2026-11-30 16:57:36,974 - INFO - World Bank automation started
+2026-11-30 16:57:37,788 - INFO - Opening World Bank website
+2026-11-30 16:57:39,536 - INFO - World Bank Kendo Grid found
+2026-11-30 16:57:42,884 - INFO - Reading World Bank records
+2026-11-30 17:05:05,448 - INFO - World Bank automation started
+2026-11-30 17:05:06,726 - INFO - Opening World Bank website
+2026-11-30 17:06:27,059 - INFO - World Bank Kendo Grid found
+2026-11-30 17:07:27,138 - ERROR - World Bank automation error: Message: 
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 73, in <module>
+    wait.until(
+    ~~~~~~~~~~^
+        lambda d: len(
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        ) > 0
+        ^^^^^
+    )
+    ^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+2026-11-30 17:07:29,377 - INFO - World Bank automation ended
+2026-11-30 17:09:47,014 - INFO - World Bank automation started
+2026-11-30 17:09:47,777 - INFO - Opening World Bank website
+2026-11-30 17:09:51,459 - INFO - World Bank Kendo Grid found
+2026-11-30 17:09:55,522 - INFO - Reading World Bank records
+2026-11-30 17:14:24,142 - ERROR - World Bank automation error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.37)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6994e0f05]
+	(No symbol) [0x7ff6993e1db0]
+	(No symbol) [0x7ff699263433]
+	(No symbol) [0x7ff699250a72]
+	(No symbol) [0x7ff6992914f6]
+	(No symbol) [0x7ff69929583f]
+	(No symbol) [0x7ff69927bea1]
+	(No symbol) [0x7ff69927d1d3]
+	(No symbol) [0x7ff699980f4f]
+	(No symbol) [0x7ff6999a7678]
+	(No symbol) [0x7ff69999af68]
+	(No symbol) [0x7ff6995fe62e]
+	(No symbol) [0x7ff6993f16f3]
+	(No symbol) [0x7ff6993ec304]
+	(No symbol) [0x7ff6993ec494]
+	(No symbol) [0x7ff6993d509c]
+	(No symbol) [0x7fffbfd8dda7]
+	(No symbol) [0x7fffc1979c5c]
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 108, in <module>
+    values = [cell.text.strip() for cell in cells]
+              ^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 105, in text
+    return self._execute(Command.GET_ELEMENT_TEXT)["value"]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 508, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 504, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=158.0.8127.37)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6994e0f05]
+	(No symbol) [0x7ff6993e1db0]
+	(No symbol) [0x7ff699263433]
+	(No symbol) [0x7ff699250a72]
+	(No symbol) [0x7ff6992914f6]
+	(No symbol) [0x7ff69929583f]
+	(No symbol) [0x7ff69927bea1]
+	(No symbol) [0x7ff69927d1d3]
+	(No symbol) [0x7ff699980f4f]
+	(No symbol) [0x7ff6999a7678]
+	(No symbol) [0x7ff69999af68]
+	(No symbol) [0x7ff6995fe62e]
+	(No symbol) [0x7ff6993f16f3]
+	(No symbol) [0x7ff6993ec304]
+	(No symbol) [0x7ff6993ec494]
+	(No symbol) [0x7ff6993d509c]
+	(No symbol) [0x7fffbfd8dda7]
+	(No symbol) [0x7fffc1979c5c]
+
+2026-11-30 17:14:26,619 - INFO - World Bank automation ended
+2026-11-30 17:20:30,389 - INFO - World Bank automation started
+2026-11-30 17:20:31,164 - INFO - Opening World Bank website
+2026-11-30 17:20:32,959 - INFO - World Bank Kendo Grid found
+2026-11-30 17:20:35,737 - INFO - Reading records from Kendo data source
+2026-11-30 17:20:36,352 - INFO - Total records reported: 1544
+2026-11-30 17:20:36,353 - INFO - Pages processed: 1
+2026-11-30 17:20:36,353 - INFO - Columns detected: ['Firm Name', 'Additional Firm Info', 'Address', 'Country', 'From Date', 'To Date', 'Grounds']
+2026-11-30 17:20:36,367 - INFO - Records extracted: 686
+2026-11-30 17:20:37,744 - INFO - Excel file created successfully
+2026-11-30 17:20:37,744 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\application_30-11-26\World_Bank_Debarred.xlsx
+2026-11-30 17:20:39,900 - INFO - World Bank automation ended
+2026-11-30 17:24:37,320 - INFO - World Bank automation started
+2026-11-30 17:24:38,575 - INFO - Opening World Bank website
+2026-11-30 17:25:26,200 - INFO - World Bank Kendo Grid found
+2026-11-30 17:25:26,200 - INFO - Reading grid columns and records
+2026-11-30 17:25:28,956 - INFO - Total records reported: 1544
+2026-11-30 17:25:28,956 - INFO - Pages processed: 16
+2026-11-30 17:25:28,975 - INFO - Records extracted: 1493
+2026-11-30 17:25:29,891 - INFO - Excel file created successfully
+2026-11-30 17:25:29,892 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 17:25:32,179 - INFO - World Bank automation ended
+2026-11-30 17:35:20,798 - INFO - World Bank data processing started
+2026-11-30 17:35:20,799 - ERROR - World Bank automation error: Source file not found: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\Sanctioned individuals and firms.xlsx
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 64, in <module>
+    raise FileNotFoundError(f"Source file not found: {SOURCE_FILE}")
+FileNotFoundError: Source file not found: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\Sanctioned individuals and firms.xlsx
+2026-11-30 17:35:20,800 - INFO - World Bank processing ended
+2026-11-30 17:35:31,479 - INFO - World Bank data processing started
+2026-11-30 17:35:31,480 - ERROR - World Bank automation error: Source file not found: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\Sanctioned individuals and firms.xlsx
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 64, in <module>
+    raise FileNotFoundError(f"Source file not found: {SOURCE_FILE}")
+FileNotFoundError: Source file not found: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\Sanctioned individuals and firms.xlsx
+2026-11-30 17:35:31,481 - INFO - World Bank processing ended
+2026-11-30 17:47:59,429 - INFO - World Bank automation started
+2026-11-30 17:48:00,801 - INFO - Opening World Bank website
+2026-11-30 17:50:04,190 - ERROR - World Bank automation error: Message: 
+Traceback (most recent call last):
+  File "c:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\world_bank.py", line 78, in <module>
+    wait.until(
+    ~~~~~~~~~~^
+        lambda d: d.execute_script("""
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        """)
+        ^^^^
+    )
+    ^
+  File "C:\Users\secma\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+2026-11-30 17:50:06,440 - INFO - World Bank automation ended
+2026-11-30 17:50:10,665 - INFO - World Bank automation started
+2026-11-30 17:50:11,335 - INFO - Opening World Bank website
+2026-11-30 17:50:19,400 - INFO - World Bank Kendo Grid found
+2026-11-30 17:50:19,400 - INFO - Reading grid columns and records
+2026-11-30 17:50:20,889 - INFO - Total website records: 1544
+2026-11-30 17:50:20,889 - INFO - Pages processed: 16
+2026-11-30 17:50:20,900 - INFO - Firm records extracted: 625
+2026-11-30 17:50:22,315 - INFO - Excel file created successfully
+2026-11-30 17:50:22,315 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 17:50:24,534 - INFO - World Bank automation ended
+2026-11-30 17:50:54,641 - INFO - World Bank automation started
+2026-11-30 17:50:55,868 - INFO - Opening World Bank website
+2026-11-30 17:51:06,519 - INFO - World Bank Kendo Grid found
+2026-11-30 17:51:06,519 - INFO - Reading grid columns and records
+2026-11-30 17:51:08,154 - INFO - Total website records: 1544
+2026-11-30 17:51:08,154 - INFO - Pages processed: 16
+2026-11-30 17:51:08,167 - INFO - Firm records extracted: 625
+2026-11-30 17:51:09,558 - INFO - Excel file created successfully
+2026-11-30 17:51:09,558 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 17:51:11,784 - INFO - World Bank automation ended
+2026-11-30 17:51:13,143 - INFO - World Bank automation started
+2026-11-30 17:51:13,694 - INFO - Opening World Bank website
+2026-11-30 17:51:21,724 - INFO - World Bank Kendo Grid found
+2026-11-30 17:51:21,725 - INFO - Reading grid columns and records
+2026-11-30 17:51:23,334 - INFO - Total website records: 1544
+2026-11-30 17:51:23,334 - INFO - Pages processed: 16
+2026-11-30 17:51:23,345 - INFO - Firm records extracted: 625
+2026-11-30 17:51:24,697 - INFO - Excel file created successfully
+2026-11-30 17:51:24,698 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 17:51:26,952 - INFO - World Bank automation ended
+2026-11-30 17:55:29,943 - INFO - World Bank automation started
+2026-11-30 17:55:31,859 - INFO - Opening World Bank website
+2026-11-30 17:55:34,905 - INFO - World Bank Kendo Grid found
+2026-11-30 17:55:38,336 - INFO - Reading records from Kendo data source
+2026-11-30 17:55:39,470 - INFO - Total records reported: 1544
+2026-11-30 17:55:39,470 - INFO - Pages processed: 1
+2026-11-30 17:55:39,471 - INFO - Columns detected: ['Firm Name', 'Additional Firm Info', 'Address', 'Country', 'From Date', 'To Date', 'Grounds']
+2026-11-30 17:55:39,485 - INFO - Records extracted: 686
+2026-11-30 17:55:40,962 - INFO - Excel file created successfully
+2026-11-30 17:55:40,963 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\application_30-11-26\World_Bank_Debarred.xlsx
+2026-11-30 17:55:43,169 - INFO - World Bank automation ended
+2026-11-30 17:56:27,835 - INFO - World Bank automation started
+2026-11-30 17:56:29,125 - INFO - Opening World Bank website
+2026-11-30 17:56:39,845 - INFO - World Bank Kendo Grid found
+2026-11-30 17:56:39,845 - INFO - Reading grid columns and records
+2026-11-30 17:56:41,310 - INFO - Total website records: 1544
+2026-11-30 17:56:41,310 - INFO - Pages processed: 16
+2026-11-30 17:56:41,321 - INFO - Firm records extracted: 625
+2026-11-30 17:56:42,668 - INFO - Excel file created successfully
+2026-11-30 17:56:42,668 - INFO - Output file: C:\Users\secma\Desktop\Nishika\World Bank Debarred Firms and Individuals\World_Bank_Debarred.xlsx
+2026-11-30 17:56:44,911 - INFO - World Bank automation ended

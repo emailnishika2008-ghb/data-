@@ -1,0 +1,41 @@
+2026-12-03 17:55:59,475 - INFO - Configuration File: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE\config.ini
+2026-12-03 17:55:59,475 - INFO - Date Format: DD-MM-YYYY
+2026-12-03 17:55:59,475 - INFO - Log Level: INFO
+2026-12-03 17:55:59,475 - INFO - Output Folder: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE
+2026-12-03 17:55:59,476 - INFO - Application Folder: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE\application_03-12-26
+2026-12-03 17:55:59,476 - INFO - ==========================================
+2026-12-03 17:55:59,476 - INFO - PROGRAM STARTED
+2026-12-03 17:55:59,476 - INFO - ==========================================
+2026-12-03 17:55:59,477 - INFO - Checking old generated files...
+2026-12-03 17:55:59,477 - INFO - Downloading BSE PDF: https://www.bseindia.com/downloads1/List_of_AP_Cancelled_by_Members.pdf
+2026-12-03 17:56:00,163 - INFO - HTTP Status: 200
+2026-12-03 17:56:00,164 - INFO - PDF downloaded successfully: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE\List_of_AP_Cancelled_by_Members.pdf
+2026-12-03 17:56:00,165 - INFO - Downloaded file size: 286384 bytes
+2026-12-03 17:56:00,167 - INFO - Reading BSE PDF: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE\List_of_AP_Cancelled_by_Members.pdf
+2026-12-03 17:56:00,175 - INFO - Total PDF Pages: 8
+2026-12-03 17:56:00,175 - INFO - Reading PDF Page: 1
+2026-12-03 17:56:00,853 - INFO - PDF headings detected: ['Sr No', 'CLEARING NO', 'MEMBER NAME', 'CLIENT NAME', 'TRADE NAME', 'AP REG. NO', 'AP REG. DATE', 'CAN. DATE', 'STATUS']
+2026-12-03 17:56:00,856 - INFO - Reading PDF Page: 2
+2026-12-03 17:56:01,493 - INFO - Reading PDF Page: 3
+2026-12-03 17:56:02,056 - INFO - Reading PDF Page: 4
+2026-12-03 17:56:02,723 - INFO - Reading PDF Page: 5
+2026-12-03 17:56:03,391 - INFO - Reading PDF Page: 6
+2026-12-03 17:56:03,952 - INFO - Reading PDF Page: 7
+2026-12-03 17:56:04,507 - INFO - Reading PDF Page: 8
+2026-12-03 17:56:04,670 - INFO - Total extracted records: 505
+2026-12-03 17:56:04,670 - INFO - Extracted columns: ['Sr No', 'CLEARING NO', 'MEMBER NAME', 'CLIENT NAME', 'TRADE NAME', 'AP REG. NO', 'AP REG. DATE', 'CAN. DATE', 'STATUS']
+2026-12-03 17:56:04,670 - INFO - PDF data loaded successfully: 505 records
+2026-12-03 17:56:04,671 - INFO - Cleaning extracted BSE data...
+2026-12-03 17:56:04,671 - INFO - AP Name Column: CLIENT NAME
+2026-12-03 17:56:04,671 - INFO - Member Column: MEMBER NAME
+2026-12-03 17:56:04,672 - INFO - Status Column: STATUS
+2026-12-03 17:56:04,672 - INFO - Cancellation Date Column: CAN. DATE
+2026-12-03 17:56:04,676 - INFO - Rows after cleaning: 505
+2026-12-03 17:56:04,822 - INFO - Cancellation dates formatted.
+2026-12-03 17:56:04,823 - INFO - Non-empty cancellation dates: 505
+2026-12-03 17:56:05,187 - INFO - Excel file created successfully.
+2026-12-03 17:56:05,187 - INFO - Output file: C:\Users\secma\Desktop\Nishika\BSE\Ap_cancelled_for _Disciplinary_reason_BSE\List_of_AP_Cancelled_by_Members_cleaned.xlsx
+2026-12-03 17:56:05,187 - INFO - Final records: 505
+2026-12-03 17:56:05,187 - INFO - ==========================================
+2026-12-03 17:56:05,188 - INFO - PROGRAM COMPLETED
+2026-12-03 17:56:05,188 - INFO - ==========================================

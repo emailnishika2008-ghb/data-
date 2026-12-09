@@ -1,0 +1,6 @@
+ Hi  everyone 
+ we are learning file I/O
+ using java 
+ i like programming in java
+
+1,2,45,55,86,76
